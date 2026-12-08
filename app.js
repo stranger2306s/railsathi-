@@ -1,0 +1,1 @@
+console.log("Welcome to RailSathi! Happy journey, travellers!");
